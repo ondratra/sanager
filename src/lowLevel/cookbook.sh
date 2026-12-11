@@ -1175,8 +1175,15 @@ function pkg_aiServers {
         cp "$SANAGER_DATA_SOURCE_DOCKER_SERVICES_DIR/docker-compose.openWebUi.yaml" "$SANAGER_DOCKER_SERVICES"
     }
 
+    function installModelTools {
+        PACKAGES="llama.cpp-tools-extra"
+
+        aptInstall $PACKAGES
+    }
+
     installOllama
     installOpenWebUi
+    installModelTools
 }
 
 function pkg_aiCodingCli {
