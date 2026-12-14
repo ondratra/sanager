@@ -868,7 +868,7 @@ function pkg_nix {
         wgetDownload $PACKAGE_URL -O $INSTALL_FILE
 
         chmod +x $INSTALL_FILE
-        sudo -u $SCRIPT_EXECUTING_USER ./$INSTALL_FILE # run install file
+        sudo -u $SCRIPT_EXECUTING_USER ./$INSTALL_FILE --daemon # run install file
     fi
 
     # setup flake feature
