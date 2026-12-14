@@ -1,4 +1,4 @@
-32,38c32,38
+32,38c32,39
 < #if ! shopt -oq posix; then
 < #  if [ -f /usr/share/bash-completion/bash_completion ]; then
 < #    . /usr/share/bash-completion/bash_completion
@@ -14,3 +14,4 @@
 >     . /etc/bash_completion
 >   fi
 > fi
+> eval "$(fzf --bash)"
