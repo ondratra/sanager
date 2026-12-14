@@ -1178,6 +1178,11 @@ function pkg_aiServers {
     function installModelTools {
         PACKAGES="llama.cpp-tools-extra"
 
+        # needed packages are currently only in sid -> skip it elsewhere before they go stable
+        if ! is_debian_sid; then
+            return
+        fi
+
         aptInstall $PACKAGES
     }
 
